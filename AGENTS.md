@@ -20,4 +20,7 @@ official schemas. Base changes on those, and watch for these traps:
 - Location and parameter keys have 3 characters; an available-data key is the
   two joined together.
 
+Before finishing work, follow the
+[apply-guidelines skill](.agents/skills/apply-guidelines/SKILL.md).
+
 Read `.agents/skills/update-dependencies/SKILL.md` before updating dependencies.
